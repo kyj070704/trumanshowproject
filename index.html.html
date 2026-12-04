@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>트루먼 쇼 - 만들어진 세계와 자유</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    @font-face {
+      font-family: 'TheJamsil5Bold';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil5Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'KOTRAHOPE';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2110@1.0/KOTRAHOPE.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+  
+    body {
+      font-family: 'KOTRAHOPE', sans-serif;
+      background-color: #eef4fa;
+      color: #1e293b;
+      line-height: 1.7;
+      margin: 0;
+      padding: 24px;
+    }
+
+    h1, h2 {
+      font-family: 'TheJamsil5Bold', sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    p {
+      font-size: 18px;
+      text-align: justify;
+    }
+
+    
+    #page-title {
+      color: #0f4c81;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .box {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 18px 0;
+    }
+
+    .quote {
+      color: #0f4c81;
+      font-style: italic;
+    }
+
+  
+    nav a {
+      display: inline-block;
+      margin-right: 14px;
+      padding: 6px 10px;
+      color: #1e293b;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    nav a:hover {
+      background-color: #0f4c81;
+      color: #ffffff;
+    }
+
+    .box:hover {
+      border-color: #0f4c81;
+    }
+  </style>
+
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1 id="page-title">《트루먼 쇼》: 진짜 내 삶을 찾아서</h1>
+    <nav>
+      <a href="#intro">작품 소개</a>
+      <a href="#review">본문</a>
+      <a href="#gallery">갤러리</a>
+      <a href="#media">트루먼의 감정의 소용돌이</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+    <section id="intro" class="box">
+      <h2>1. 작품 소개</h2>
+      <p>
+        《트루먼 쇼》는 태어나서부터 성인이 될 때까지 모든 일상이 24시간 생중계되는 거대한 세트장 속에서 살아가는 남자 트루먼 버뱅크의 이야기입니다.
+      </p>
+      <div>
+        <p class="quote">"설령 그 길이 위험하고 낯설더라도, 타인이 짜 놓은 각본이 아닌 내가 선택한 내일을 살고 싶다."</p>
+      </div>
+    </section>
+
+    <section id="review" class="box">
+      <h2>2. 본문 </h2>
+      <p id="review-text">
+        평온해 보이기만 하던 씨헤이븐의 일상은 아주 작은 어긋남에서 균열이 생깁니다. 
+        <span id="point1">조명 낙하, 아내의 광고, 반복되는 주변 사람들의 움직임</span>을 마주하며 트루먼은 자신이 안전하게 보호받는 것이 아니라 통제되고 있음을 깨닫습니다.
+        <span id="point2">마지막 장면에서 벽 끝의 문을 열고 바깥 세상으로 나아가는 선택은, 익숙한 안전지대보다 주체적인 삶을 택한 용기 있는 결단이었습니다.</span>
+      </p>
+      <input type="button" value="!!강조!!" onclick="textstyle()">
+  
+    </section>
+
+    <section id="gallery" class="box">
+      <h2>3. 갤러리</h2>
+      <div>
+        <p>콤보박스 클릭하기</p>
+        <select id="sceneSelect" onchange="imgchange()">
+          <option value="s1.jpg" selected>장면 1 (주인공)</option>
+          <option value="s2.png">장면 2 (일상의 균열)</option>
+          <option value="s3.jpg">장면 3 (바다를 향한 두려움과 도전)</option>
+          <option value="s4.jpg">장면 4 (세트의 벽에 닿다)</option>
+          <option value="s5.png">장면 5 (출구의 문 앞에서)</option>
+        </select>
+        <br><br>
+        <img id="sceneImg" src="s1.jpg" alt="트루먼 쇼 장면 이미지" width="360">
+      </div>
+    </section>
+
+    <section id="media" class="box">
+      <h2>4. 트루먼의 감정의 소용돌이 </h2>
+      <div>
+        <p>30년 인생의 전부가 무너지는 충격과 동시에 비로소 진실에 닿았다는 복합적인 감정의 소용돌이를 표현해줍니다.</p>
+        <audio controls>
+          <source src="audio.mp4" type="audio/mp4">
+          브라우저가 오디오 태그를 지원하지 않습니다.
+        </audio>
+      </div>
+      <hr>
+      <div>
+        <p>트루먼의 마지막 인사 "못 볼지 모르니 미리 말하죠. 굿 애프터눈, 굿 이브닝, 그리고 굿 나잇."
+        </p>
+        <video width="360" controls>
+          <source src="video.mp4" type="video/mp4">
+          브라우저가 비디오 태그를 지원하지 않습니다.
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>
+      작성자: 김예지 / 202678194 
+    </p>
+  </footer>
+</body>
+</html>
